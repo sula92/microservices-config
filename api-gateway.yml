@@ -32,4 +32,3 @@ management:
   endpoint:
     gateway:
       access: read-only
-      enabled: true
